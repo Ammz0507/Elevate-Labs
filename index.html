@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Professional Responsive Landing Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="#" class="logo" aria-label="Homepage">ProBrand</a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation menu">&#9776;</button>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="container hero-content">
+      <h1 class="hero-title">Empower Your Business with ProBrand</h1>
+      <p class="hero-subtitle">Innovative solutions crafted for your success. Experience the difference a professional touch brings.</p>
+      <a href="#contact" class="btn btn-primary">Get Started</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2025 ProBrand. All rights reserved.</p>
+      <div class="social-links" role="list">
+        <a href="#" class="social-link" aria-label="Facebook" role="listitem" tabindex="0">Facebook</a>
+        <a href="#" class="social-link" aria-label="Twitter" role="listitem" tabindex="0">Twitter</a>
+        <a href="#" class="social-link" aria-label="LinkedIn" role="listitem" tabindex="0">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navToggle = document.querySelector(".nav-toggle");
+    const nav = document.querySelector(".nav");
+
+    navToggle.addEventListener("click", () => {
+      nav.classList.toggle("nav-visible");
+    });
+  </script>
+</body>
+</html>
